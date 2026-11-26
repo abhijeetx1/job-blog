@@ -7,7 +7,7 @@ import { Users, Target, Award, Globe, Code2, Zap, Heart, Lightbulb } from 'lucid
 export default function About() {
   const teamMembers = [
     {
-      name: "Abhijeet ji",
+      name: "ABHIJEET",
       role: "Founder & CEO",
       experience: "2+ years in tech industry",
       expertise: "AI, Tech Career, Strategic Leadership"
